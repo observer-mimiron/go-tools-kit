@@ -1,0 +1,16 @@
+# OS/editor files
+.DS_Store
+.idea/
+.vscode/
+
+# Go build/test output
+*.test
+*.out
+coverage.out
+bin/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
