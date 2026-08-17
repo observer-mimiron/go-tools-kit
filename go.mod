@@ -10,6 +10,7 @@ require (
 	github.com/buger/jsonparser v1.1.1
 	github.com/denverdino/aliyungo v0.0.0-20230411124812-ab98a9173ace
 	github.com/envoyproxy/protoc-gen-validate v1.0.4
+	github.com/gin-gonic/gin v1.11.0
 	github.com/go-kratos/kratos/contrib/config/apollo/v2 v2.0.0-20240601080717-c0a7935bb120
 	github.com/go-kratos/kratos/contrib/metrics/prometheus/v2 v2.0.0-20240322155018-41971ffa647a
 	github.com/go-kratos/kratos/v2 v2.7.3
@@ -59,7 +60,6 @@ require (
 	github.com/fsnotify/fsnotify v1.6.0 // indirect
 	github.com/gabriel-vasile/mimetype v1.4.8 // indirect
 	github.com/gin-contrib/sse v1.1.0 // indirect
-	github.com/gin-gonic/gin v1.11.0 // indirect
 	github.com/go-kratos/aegis v0.2.0 // indirect
 	github.com/go-logr/logr v1.4.1 // indirect
 	github.com/go-logr/stdr v1.2.2 // indirect

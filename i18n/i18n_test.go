@@ -2,15 +2,20 @@ package i18n
 
 import (
 	"encoding/json"
-	"fmt"
+	"os"
 	"testing"
 
 	"github.com/stretchr/testify/assert"
 )
 
 func TestReadFromZip(t *testing.T) {
-	_, err := ReadFromZip("/Users/liyanbing/Downloads/language.zip")
-	assert.Nil(t, err)
-	str, _ := json.Marshal(languages)
-	fmt.Println(string(str))
+	path := os.Getenv("LANGUAGE_PATH")
+	if path == "" {
+		t.Skip("set LANGUAGE_PATH to run the external language archive test")
+	}
+
+	_, err := ReadFromZip(path)
+	assert.NoError(t, err)
+	_, err = json.Marshal(languages)
+	assert.NoError(t, err)
 }
